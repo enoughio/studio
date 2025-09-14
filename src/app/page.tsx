@@ -1,7 +1,12 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { BookOpen, UserCheck, MessageSquare, Award, Users, Mail, Phone, MapPin } from 'lucide-react';
+import { BookOpen, UserCheck, MessageSquare, Award, Users, Mail, Phone, MapPin, ChevronDown } from 'lucide-react';
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from "@/components/ui/collapsible"
 
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
@@ -36,7 +41,7 @@ export default function Home() {
               Unlock Your Potential with Expert Tutors
             </h1>
             <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/90">
-              SkillConnect Tutors provides personalized, one-on-one tutoring to help you achieve academic excellence.
+              SkillConnect Tutors provides personalized, one-on-one home tutoring to help you achieve academic excellence.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
@@ -74,43 +79,69 @@ export default function Home() {
 
         {/* Tutor Registration Section */}
         <section id="tutors" className="py-16 md:py-24">
-          <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
-            <div className="space-y-4">
+          <div className="container mx-auto">
+            <div className="text-center mb-8">
               <h2 className="text-3xl md:text-4xl font-bold font-headline">Share Your Knowledge</h2>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-lg text-muted-foreground mt-2">
                 Join our community of passionate educators and make a real impact. We provide the platform, you provide the expertise.
               </p>
             </div>
-            <Card className="shadow-lg">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2"><UserCheck /> Tutor Registration</CardTitle>
-                <CardDescription>Fill out the form below to start your journey as a tutor.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <TutorRegistrationForm />
-              </CardContent>
-            </Card>
+            <Collapsible className="max-w-3xl mx-auto">
+              <CollapsibleTrigger asChild>
+                <div className="flex justify-center">
+                    <Button variant="outline" className="w-full md:w-auto">
+                        <UserCheck className="mr-2 h-4 w-4" />
+                        Register as a Tutor
+                        <ChevronDown className="ml-2 h-4 w-4" />
+                    </Button>
+                </div>
+              </CollapsibleTrigger>
+              <CollapsibleContent>
+                <Card className="shadow-lg mt-6">
+                  <CardHeader>
+                    <CardTitle className="flex items-center gap-2"><UserCheck /> Tutor Registration</CardTitle>
+                    <CardDescription>Fill out the form below to start your journey as a tutor.</CardDescription>
+                  </CardHeader>
+                  <CardContent>
+                    <TutorRegistrationForm />
+                  </CardContent>
+                </Card>
+              </CollapsibleContent>
+            </Collapsible>
           </div>
         </section>
 
         {/* Student Enrollment Section */}
         <section id="students" className="py-16 md:py-24 bg-card">
-          <div className="container mx-auto grid md:grid-cols-2 gap-12 items-center">
-            <Card className="shadow-lg order-2 md:order-1">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2"><BookOpen /> Student Enrollment</CardTitle>
-                <CardDescription>Ready to excel? Enroll today and get matched with the perfect tutor.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <StudentEnrollmentForm />
-              </CardContent>
-            </Card>
-            <div className="space-y-4 order-1 md:order-2">
+           <div className="container mx-auto">
+            <div className="text-center mb-8">
               <h2 className="text-3xl md:text-4xl font-bold font-headline">Start Your Learning Journey</h2>
-              <p className="text-lg text-muted-foreground">
+              <p className="text-lg text-muted-foreground mt-2">
                 Get personalized help to conquer your academic goals. Our expert tutors are here to guide you every step of the way.
               </p>
             </div>
+            <Collapsible className="max-w-3xl mx-auto">
+              <CollapsibleTrigger asChild>
+                <div className="flex justify-center">
+                    <Button className="w-full md:w-auto">
+                        <BookOpen className="mr-2 h-4 w-4" />
+                        Enroll as a Student
+                        <ChevronDown className="ml-2 h-4 w-4" />
+                    </Button>
+                </div>
+              </CollapsibleTrigger>
+              <CollapsibleContent>
+                <Card className="shadow-lg mt-6">
+                  <CardHeader>
+                    <CardTitle className="flex items-center gap-2"><BookOpen /> Student Enrollment</CardTitle>
+                    <CardDescription>Ready to excel? Enroll today and get matched with the perfect tutor.</CardDescription>
+                  </CardHeader>
+                  <CardContent>
+                    <StudentEnrollmentForm />
+                  </CardContent>
+                </Card>
+              </CollapsibleContent>
+            </Collapsible>
           </div>
         </section>
         
