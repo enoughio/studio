@@ -27,7 +27,7 @@ export function Header() {
         <div className="flex flex-1 items-center justify-end">
            <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="transition-colors hover:text-primary">
+              <Link key={link.href} href={link.href} className="transition-colors hover:text-primary_foreground hover:bg-primary px-3 py-2 rounded-md">
                 {link.label}
               </Link>
             ))}

@@ -38,7 +38,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-primary/70" />
           <div className="relative container mx-auto flex flex-col items-center justify-center h-full text-center text-primary-foreground p-4">
             <h1 className="text-4xl md:text-6xl font-bold font-headline tracking-tight">
-              Personalized Home Tutoring, Just for You
+              Unlock Your Potential with Personalized Home Tutoring
             </h1>
             <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/90">
               Kaushaly Home Learning provides dedicated, one-on-one home tutoring to help students achieve academic excellence.
@@ -92,7 +92,7 @@ export default function Home() {
                     <Button variant="outline" className="w-full md:w-auto">
                         <UserCheck className="mr-2 h-4 w-4" />
                         Register as a Tutor
-                        <ChevronDown className="ml-2 h-4 w-4" />
+                        <ChevronDown className="ml-2 h-4 w-4 transition-transform data-[state=open]:rotate-180" />
                     </Button>
                 </div>
               </CollapsibleTrigger>
@@ -126,7 +126,7 @@ export default function Home() {
                     <Button className="w-full md:w-auto">
                         <BookOpen className="mr-2 h-4 w-4" />
                         Enroll as a Student
-                        <ChevronDown className="ml-2 h-4 w-4" />
+                        <ChevronDown className="ml-2 h-4 w-4 transition-transform data-[state=open]:rotate-180" />
                     </Button>
                 </div>
               </CollapsibleTrigger>
