@@ -38,7 +38,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-primary/70" />
           <div className="relative container mx-auto flex flex-col items-center justify-center h-full text-center text-primary-foreground p-4">
             <h1 className="text-4xl md:text-6xl font-bold font-headline tracking-tight">
-              Unlock Your Potential with Personalized Home Tutoring
+              Personalized Home Tutoring for Academic Excellence
             </h1>
             <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/90">
               Kaushaly Home Learning provides dedicated, one-on-one home tutoring to help students achieve academic excellence.
