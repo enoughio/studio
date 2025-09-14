@@ -38,10 +38,10 @@ export default function Home() {
           <div className="absolute inset-0 bg-primary/70" />
           <div className="relative container mx-auto flex flex-col items-center justify-center h-full text-center text-primary-foreground p-4">
             <h1 className="text-4xl md:text-6xl font-bold font-headline tracking-tight">
-              Unlock Your Potential with Expert Tutors
+              Personalized Home Tutoring, Just for You
             </h1>
             <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/90">
-              SkillConnect Tutors provides personalized, one-on-one home tutoring to help you achieve academic excellence.
+              Kaushaly Home Learning provides dedicated, one-on-one home tutoring to help students achieve academic excellence.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
@@ -166,7 +166,7 @@ export default function Home() {
                         <Mail className="h-6 w-6 text-primary mt-1" />
                         <div>
                             <h4 className="font-semibold">Email</h4>
-                            <a href="mailto:support@skillconnect.com" className="text-muted-foreground hover:text-primary transition-colors">support@skillconnect.com</a>
+                            <a href="mailto:support@kaushaly.com" className="text-muted-foreground hover:text-primary transition-colors">support@kaushaly.com</a>
                         </div>
                     </div>
                     <div className="flex items-start gap-3">

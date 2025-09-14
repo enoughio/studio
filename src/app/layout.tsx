@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'SkillConnect Tutors',
-  description: 'Connecting students with expert tutors.',
+  title: 'Kaushaly Home Learning',
+  description: 'Personalized home tutoring for academic excellence.',
 };
 
 export default function RootLayout({
